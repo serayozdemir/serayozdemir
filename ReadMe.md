@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br>🔭 I’m currently working on improving my frontend development skills by building projects with React, Next.js, and modern UI libraries<br>🤝 I’m looking to collaborate on frontend projects that focus on clean UI/UX, responsive design, and creative web apps<br>🫱 I’m looking for help with best practices in large-scale React applications and performance optimization<br>🌱 I’m currently learning Vue.js, <br>💬 Ask me about JavaScript, React, Next.js, and creating responsive web apps<br>⚡ Fun fact: I enjoy turning design ideas into functional websites, and debugging is like solving puzzles for me 🧩
+<br>🔭 I’m currently working on improving my frontend development skills by building projects with React, Next.js, and modern UI libraries<br>🤝 I’m looking to collaborate on frontend projects that focus on clean UI/UX, responsive design, and creative web apps<br>🫱 I’m looking for help with best practices in large-scale React applications and performance optimization<br>🌱 I’m currently learning React, <br>💬 Ask me about JavaScript, React, Next.js, and creating responsive web apps<br>⚡ Fun fact: I enjoy turning design ideas into functional websites, and debugging is like solving puzzles for me 🧩
 
 
 ## 🌐 Socials:
